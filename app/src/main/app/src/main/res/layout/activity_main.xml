@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://android.com"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#F5F7FA">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Выбери эффект поверх экрана"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#1E293B"
+        android:layout_marginBottom="24dp"/>
+
+    <Button
+        android:id="@+id/btnSnow"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="❄️ Снег"
+        android:textSize="16sp"
+        android:layout_marginBottom="10dp"/>
+
+    <Button
+        android:id="@+id/btnAutumn"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="🍂 Осенние листья"
+        android:textSize="16sp"
+        android:layout_marginBottom="10dp"/>
+
+    <Button
+        android:id="@+id/btnLeaves"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="🍃 Листья"
+        android:textSize="16sp"
+        android:layout_marginBottom="10dp"/>
+
+    <Button
+        android:id="@+id/btnRain"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="💧 Дождь"
+        android:textSize="16sp"
+        android:layout_marginBottom="10dp"/>
+
+    <Button
+        android:id="@+id/btnSakura"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="🌸 Сакура"
+        android:textSize="16sp"
+        android:layout_marginBottom="20dp"/>
+
+    <Button
+        android:id="@+id/btnStop"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="⏹ Выключить эффект"
+        android:textSize="16sp"
+        android:backgroundTint="#EF4444"
+        android:textColor="#FFFFFF"/>
+
+</LinearLayout>
